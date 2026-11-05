@@ -1,5 +1,10 @@
 # Changelog
 
+## v20
+
+- Bumps the BepInEx dependency to `BepInExPack_GTFO-3.2.4`. Moves in step with the GTFO.EZ
+  family's version number. No change in this mod's own behavior.
+
 ## v19
 
 - Moves in step with the GTFO.EZ family's version number (GTFO.EZ, GTFO.EZ.AbsurdWeapons,

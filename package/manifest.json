@@ -1,9 +1,9 @@
 {
   "name": "GtfoSkipDrop",
-  "version_number": "19.0.0",
+  "version_number": "20.0.0",
   "website_url": "https://github.com/mindattic/GTFO.SkipDrop",
   "description": "Skips the opening elevator animation and shortens the drop at the start of every expedition. Nothing else. Based on TheArchive by AuriRex.",
   "dependencies": [
-    "BepInEx-BepInExPack_GTFO-3.2.3"
+    "BepInEx-BepInExPack_GTFO-3.2.4"
   ]
 }
