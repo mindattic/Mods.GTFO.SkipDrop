@@ -40,3 +40,8 @@ _Nothing recorded yet._
 | G.SD-T17 | 2026-10-26 | chore | closed | Cut the v18 release: fold in the FastElevator restore-flag bug fix, bump VERSION/manifest, rebuild and repackage dist/ | package/CHANGELOG.md |
 | G.SD-T18 | 2026-11-01 | chore | closed | Rename repo to Mods.GTFO.SkipDrop for mod organization (GitHub + folder + refs) | 835fda95fe604ee30b53e177ea78ce3b13ca7b0f |
 | G.SD-T19 | 2026-11-01 | chore | closed | Cut v19 release: bump VERSION/manifest, rebuild and repackage dist/ | f979e28 on main; dotnet build 0 warnings/0 errors; dist/GTFO.SkipDrop-19.0.0.zip built |
+| G.SD-T20 | 2026-11-02 | docs | open | Adopt MindAttic.Agency docs-site pipeline, publish README to GitHub Pages (HOUSE-LAW-14) | — |
+| G.SD-T21 | 2026-11-02 | fix | closed | Bughunt sweep, two passes: find and fix real bugs across tracked source (user request 2026-11-02) | — |
+| G.SD-T22 | 2026-11-05 | chore | open | Bump BepInExPack_GTFO dependency to 3.2.4 and release v20.0.0 | — |
+| G.SD-T23 | 2026-11-05 | docs | open | Audit README(s) for accuracy against current code/config and v20 release | — |
+| G.SD-T24 | 2026-11-10 | chore | closed | Crash recovery: commit the command-catalog sync (.agent/commands/*.md) and regenerated docs/USER_STORIES.md left uncommitted by the session crash | — |
