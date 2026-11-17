@@ -32,7 +32,7 @@ _Nothing recorded yet._
 | G.SD-T9 | 2026-10-18 | fix | closed | A drop cut short (leaving or the expedition ending mid-drop) restores the fast-elevator dev flag when the elevator is cleaned up, instead of leaving it on until the next drop | cd683c2 |
 | G.SD-T10 | 2026-10-19 | chore | wont-do | Convert tracked source files to LF line endings via .gitattributes, per HOUSE-LAW-13 (low priority) | — |
 | G.SD-T11 | 2026-10-20 | chore | closed | Bump GTFO.SkipDrop to v5.0.0 for release: changelog for the corrected Thunderstore description (user request) | 123ffa0 |
-| G.SD-T12 | 2026-10-20 | docs | open | Publish GTFO.SkipDrop docs to GitHub Pages via the shared Agency DocFX pipeline: run adopt-docs-site.ps1 (README.md as home page, docs/*.md as articles, API reference only where the code builds in CI), enable Pages with build_type=workflow, set the repo homepage URL, retire tools/build-readme.ps1 and README.htm, confirm the docs Actions run is green and https://mindattic.github.io/GTFO.SkipDrop/ returns 200. Depends on MAT-T8. | — |
+| G.SD-T12 | 2026-10-20 | docs | closed | Publish GTFO.SkipDrop docs to GitHub Pages via the shared Agency DocFX pipeline: run adopt-docs-site.ps1 (README.md as home page, docs/*.md as articles, API reference only where the code builds in CI), enable Pages with build_type=workflow, set the repo homepage URL, retire tools/build-readme.ps1 and README.htm, confirm the docs Actions run is green and https://mindattic.github.io/GTFO.SkipDrop/ returns 200. Depends on MAT-T8. | — |
 | G.SD-T13 | 2026-10-22 | docs | closed | Update USER_STORIES.md | — |
 | G.SD-T14 | 2026-10-24 | docs | closed | Update USER_STORIES.md | — |
 | G.SD-T15 | 2026-10-24 | chore | closed | Joins the GTFO.EZ family's v17 release (previously numbered independently); no functional change | package/manifest.json |
@@ -40,8 +40,10 @@ _Nothing recorded yet._
 | G.SD-T17 | 2026-10-26 | chore | closed | Cut the v18 release: fold in the FastElevator restore-flag bug fix, bump VERSION/manifest, rebuild and repackage dist/ | package/CHANGELOG.md |
 | G.SD-T18 | 2026-11-01 | chore | closed | Rename repo to Mods.GTFO.SkipDrop for mod organization (GitHub + folder + refs) | 835fda95fe604ee30b53e177ea78ce3b13ca7b0f |
 | G.SD-T19 | 2026-11-01 | chore | closed | Cut v19 release: bump VERSION/manifest, rebuild and repackage dist/ | f979e28 on main; dotnet build 0 warnings/0 errors; dist/GTFO.SkipDrop-19.0.0.zip built |
-| G.SD-T20 | 2026-11-02 | docs | open | Adopt MindAttic.Agency docs-site pipeline, publish README to GitHub Pages (HOUSE-LAW-14) | — |
+| G.SD-T20 | 2026-11-02 | docs | closed | Adopt MindAttic.Agency docs-site pipeline, publish README to GitHub Pages (HOUSE-LAW-14) | — |
 | G.SD-T21 | 2026-11-02 | fix | closed | Bughunt sweep, two passes: find and fix real bugs across tracked source (user request 2026-11-02) | — |
 | G.SD-T22 | 2026-11-05 | chore | open | Bump BepInExPack_GTFO dependency to 3.2.4 and release v20.0.0 | — |
 | G.SD-T23 | 2026-11-05 | docs | open | Audit README(s) for accuracy against current code/config and v20 release | — |
 | G.SD-T24 | 2026-11-10 | chore | closed | Crash recovery: commit the command-catalog sync (.agent/commands/*.md) and regenerated docs/USER_STORIES.md left uncommitted by the session crash | — |
+| G.SD-T25 | 2026-11-10 | chore | closed | Adopt the shared docs-site pipeline: turn on GitHub Pages | — |
+| G.SD-T26 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
