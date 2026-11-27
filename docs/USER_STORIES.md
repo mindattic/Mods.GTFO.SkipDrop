@@ -42,8 +42,12 @@ _Nothing recorded yet._
 | G.SD-T19 | 2026-11-01 | chore | closed | Cut v19 release: bump VERSION/manifest, rebuild and repackage dist/ | f979e28 on main; dotnet build 0 warnings/0 errors; dist/GTFO.SkipDrop-19.0.0.zip built |
 | G.SD-T20 | 2026-11-02 | docs | closed | Adopt MindAttic.Agency docs-site pipeline, publish README to GitHub Pages (HOUSE-LAW-14) | — |
 | G.SD-T21 | 2026-11-02 | fix | closed | Bughunt sweep, two passes: find and fix real bugs across tracked source (user request 2026-11-02) | — |
-| G.SD-T22 | 2026-11-05 | chore | open | Bump BepInExPack_GTFO dependency to 3.2.4 and release v20.0.0 | — |
-| G.SD-T23 | 2026-11-05 | docs | open | Audit README(s) for accuracy against current code/config and v20 release | — |
+| G.SD-T22 | 2026-11-05 | chore | closed | Bump BepInExPack_GTFO dependency to 3.2.4 and release v20.0.0 | already done: 88b55bb (v20.0.0, BepInExPack 3.2.4) |
+| G.SD-T23 | 2026-11-05 | docs | closed | Audit README(s) for accuracy against current code/config and v20 release | already done: dfb7890 (README v20 audit) |
 | G.SD-T24 | 2026-11-10 | chore | closed | Crash recovery: commit the command-catalog sync (.agent/commands/*.md) and regenerated docs/USER_STORIES.md left uncommitted by the session crash | — |
 | G.SD-T25 | 2026-11-10 | chore | closed | Adopt the shared docs-site pipeline: turn on GitHub Pages | — |
 | G.SD-T26 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
+| G.SD-T27 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt loop, no concrete defect |
+| G.SD-T28 | 2026-11-27 | feature | open | Players find and install SkipDrop from its Thunderstore listing | — |
+| G.SD-T29 | 2026-11-27 | feature | open | The README install path is the Thunderstore listing, with build-from-source as the developer path | — |
+| G.SD-T30 | 2026-11-27 | docs | open | README.md Try-it line: install GtfoSkipDrop from https://thunderstore.io/c/gtfo/p/MindAttic/GtfoSkipDrop/ instead of building it; keep build.ps1 as the developer path | — |
