@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "name": "GTFO.SkipDrop",
+  "kind": "mod",
+  "tagline": "Skip the elevator. Get to the level.",
+  "summary": "GTFO.SkipDrop skips the opening elevator animation and shortens the fall at the start of every expedition, so you reach the level as fast as the game can build it. It does nothing else.",
+  "pitchTitle": "One job, done every drop",
+  "pitch": [
+    "Every GTFO expedition starts the same way: the opening animation, then the long ride down while the level generates. The first time it is atmosphere. By the hundredth, you are holding the skip button and waiting.",
+    "SkipDrop does it for you. It calls the game's own skip at the start of the ride, then removes the forced minimum fall time and the fixed delays, and cuts the landing brake to a tenth of a second. The cage lands as soon as the level is ready.",
+    "It is deliberately small: one plugin file, one config switch, no hotkeys. Everything it touches is looked up by name at runtime, so a game update that renames the elevator code makes it log an error and leave the drop alone instead of crashing."
+  ],
+  "audience": [
+    { "title": "Regular GTFO players", "text": "Save the ride-down at the start of every single expedition." },
+    { "title": "Mod testers", "text": "Get from the lobby into a level faster each time you relaunch to check a change." },
+    { "title": "Minimalists", "text": "If you want only this, not a full quality-of-life suite, this is the whole mod." }
+  ],
+  "features": [
+    { "title": "Skips the opening animation", "text": "Calls the game's own `ElevatorRide.SkipPreReleaseSequence()`, the same thing holding the in-game skip button does." },
+    { "title": "Shortens the fall", "text": "No forced minimum fall time, no wait before the cage releases, no engine start delay, and a 0.1 s landing brake." },
+    { "title": "Puts the game back", "text": "The game-wide fast-elevator flag is restored when the ride stops, or at cleanup if the drop was cut short." },
+    { "title": "Drop timings in the log", "text": "Each drop writes `Drop took N.Ns.` and a per-phase breakdown to `BepInEx/LogOutput.log`." },
+    { "title": "Safe across game updates", "text": "Built against BepInEx's core DLLs alone. If a hook is missing it patches nothing, and every hook catches its own errors." },
+    { "title": "One master switch", "text": "`[0. Mod] Enabled` turns the mod off without uninstalling it. There is nothing else to configure." }
+  ],
+  "stepsTitle": "How it works",
+  "steps": [
+    { "title": "The animation starts", "text": "A postfix calls the game's own skip immediately." },
+    { "title": "The ride begins", "text": "A prefix zeroes the minimum fall time and fixed delays and turns on the game's fast-elevator mode." },
+    { "title": "The level finishes building", "text": "The cage lands as soon as it can. Level generation time is the only floor left." },
+    { "title": "You're in", "text": "The fast-elevator flag is restored and the drop's timing is logged." }
+  ],
+  "quickstart": {
+    "title": "Build it from source",
+    "text": "Needs GTFO, BepInExPack_GTFO in a Thunderstore Mod Manager or r2modman profile, and the .NET 6 SDK.",
+    "lang": "powershell",
+    "code": "git clone https://github.com/mindattic/Mods.GTFO.SkipDrop.git\ncd Mods.GTFO.SkipDrop\n.\\build.ps1 -Profile \"Easy Mode DEV\""
+  },
+  "screenshots": [
+    { "src": "logo.png", "caption": "SkipDrop cover art", "alt": "Four prisoners rappelling down a shaft under the words SKIP DROP" }
+  ],
+  "stack": ["C#", ".NET 6", "BepInEx 6 IL2CPP", "HarmonyX", "NUnit", "Thunderstore"],
+  "ecosystem": {
+    "title": "A small companion to the GTFO mods",
+    "text": "SkipDrop shares the GTFO.EZ family's `vN` version numbering and releases on its own. Its skip logic is based on the Skip Elevator Animation feature of [TheArchive](https://github.com/AuriRex/GTFO_TheArchive) by AuriRex, used under the MIT License; install TheArchive instead if you want that feature alongside many other quality-of-life options.",
+    "related": [
+      { "name": "Mods.GTFO.EZ", "text": "The core easy-mode mod" },
+      { "name": "Mods.GTFO.CrashTestDummies", "text": "Sleeping targets for testing mods" }
+    ]
+  },
+  "status": {
+    "stage": "Released",
+    "headline": "v20 is live on Thunderstore",
+    "text": "The mod already does its one job and is published. What remains is pointing players at the listing and confirming the skip on the current game build. Multiplayer is untested: the host decides when the ride stops.",
+    "milestone": "SkipDrop v20 on Thunderstore, installed from the listing and confirmed skipping on the current game build."
+  },
+  "callToAction": "Spend less time in the elevator",
+  "links": [
+    { "label": "GtfoSkipDrop on Thunderstore", "url": "https://thunderstore.io/c/gtfo/p/MindAttic/GtfoSkipDrop/" }
+  ]
+}
