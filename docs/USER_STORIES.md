@@ -49,7 +49,7 @@ _Nothing recorded yet._
 | G.SD-T26 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
 | G.SD-T27 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt loop, no concrete defect |
 | G.SD-T28 | 2026-11-27 | feature | open | Players find and install SkipDrop from its Thunderstore listing | — |
-| G.SD-T29 | 2026-11-27 | feature | open | docs/overview.md and package/README.md send players to the Thunderstore listing, with build-from-source as the developer path | — |
+| G.SD-T29 | 2026-11-27 | feature | open | The overview and the Thunderstore page send players to the listing, with build-from-source kept for contributors | — |
 | G.SD-T30 | 2026-11-27 | docs | open | docs/overview.md Try-it line: install GtfoSkipDrop from https://thunderstore.io/c/gtfo/p/MindAttic/GtfoSkipDrop/ instead of building it; keep build.ps1 as the developer path | — |
 | G.SD-T31 | 2026-11-27 | feature | wont-do | MS-67 check #2 (exists) fails: Thunderstore listing MindAttic/GtfoSkipDrop shows the milestone release | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
 | G.SD-T32 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | a0b5179 |
