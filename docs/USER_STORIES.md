@@ -49,5 +49,16 @@ _Nothing recorded yet._
 | G.SD-T26 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
 | G.SD-T27 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt loop, no concrete defect |
 | G.SD-T28 | 2026-11-27 | feature | open | Players find and install SkipDrop from its Thunderstore listing | — |
-| G.SD-T29 | 2026-11-27 | feature | open | The README install path is the Thunderstore listing, with build-from-source as the developer path | — |
-| G.SD-T30 | 2026-11-27 | docs | open | README.md Try-it line: install GtfoSkipDrop from https://thunderstore.io/c/gtfo/p/MindAttic/GtfoSkipDrop/ instead of building it; keep build.ps1 as the developer path | — |
+| G.SD-T29 | 2026-11-27 | feature | open | docs/overview.md and package/README.md send players to the Thunderstore listing, with build-from-source as the developer path | — |
+| G.SD-T30 | 2026-11-27 | docs | open | docs/overview.md Try-it line: install GtfoSkipDrop from https://thunderstore.io/c/gtfo/p/MindAttic/GtfoSkipDrop/ instead of building it; keep build.ps1 as the developer path | — |
+| G.SD-T31 | 2026-11-27 | feature | wont-do | MS-67 check #2 (exists) fails: Thunderstore listing MindAttic/GtfoSkipDrop shows the milestone release | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
+| G.SD-T32 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | a0b5179 |
+| G.SD-T33 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| G.SD-T34 | 2026-11-30 | feature | closed | Built: the elevator drop skipped and shortened, published on Thunderstore | built: v20.0.0 on Thunderstore (88b55bb); docs/overview.md Features |
+| G.SD-T35 | 2026-11-30 | feature | closed | Built: the opening animation skipped and the fall shortened, safely | built: v20.0.0 on Thunderstore (88b55bb); docs/overview.md Features |
+| G.SD-T36 | 2026-11-30 | feature | closed | As a player, I want the drop's opening animation skipped through the game's own SkipPreReleaseSequence, so that a level starts sooner | built: v20.0.0 on Thunderstore (88b55bb); docs/overview.md Features |
+| G.SD-T37 | 2026-11-30 | feature | closed | As a player, I want no forced minimum fall time or cage-release wait, so that the drop is short | built: v20.0.0 on Thunderstore (88b55bb); docs/overview.md Features |
+| G.SD-T38 | 2026-11-30 | feature | closed | As a player, I want the game-wide fast-elevator flag restored afterwards, so that nothing else changes | built: v20.0.0 on Thunderstore (88b55bb); docs/overview.md Features |
+| G.SD-T39 | 2026-11-30 | feature | closed | As a player, I want each drop's time and per-phase breakdown in the log, so that I can see the saving | built: v20.0.0 on Thunderstore (88b55bb); docs/overview.md Features |
+| G.SD-T40 | 2026-11-30 | feature | closed | As a player, I want [0. Mod] Enabled to turn the mod off without uninstalling it | built: v20.0.0 on Thunderstore (88b55bb); docs/overview.md Features |
+| G.SD-T41 | 2026-11-30 | feature | closed | Built: GtfoSkipDrop on Thunderstore | built: https://thunderstore.io/c/gtfo/p/MindAttic/GtfoSkipDrop/ |
