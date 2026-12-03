@@ -48,9 +48,9 @@ _Nothing recorded yet._
 | G.SD-T25 | 2026-11-10 | chore | closed | Adopt the shared docs-site pipeline: turn on GitHub Pages | — |
 | G.SD-T26 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
 | G.SD-T27 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt loop, no concrete defect |
-| G.SD-T28 | 2026-11-27 | feature | open | Players find and install SkipDrop from its Thunderstore listing | — |
-| G.SD-T29 | 2026-11-27 | feature | open | The overview and the Thunderstore page send players to the listing, with build-from-source kept for contributors | — |
-| G.SD-T30 | 2026-11-27 | docs | open | docs/overview.md Try-it line: install GtfoSkipDrop from https://thunderstore.io/c/gtfo/p/MindAttic/GtfoSkipDrop/ instead of building it; keep build.ps1 as the developer path | — |
+| G.SD-T28 | 2026-11-27 | feature | closed | Players find and install SkipDrop from its Thunderstore listing | children done |
+| G.SD-T29 | 2026-11-27 | feature | closed | The overview and the Thunderstore page send players to the listing, with build-from-source kept for contributors | children done |
+| G.SD-T30 | 2026-11-27 | docs | closed | docs/overview.md Try-it line: install GtfoSkipDrop from https://thunderstore.io/c/gtfo/p/MindAttic/GtfoSkipDrop/ instead of building it; keep build.ps1 as the developer path | a898eaf |
 | G.SD-T31 | 2026-11-27 | feature | wont-do | MS-67 check #2 (exists) fails: Thunderstore listing MindAttic/GtfoSkipDrop shows the milestone release | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
 | G.SD-T32 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | a0b5179 |
 | G.SD-T33 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
@@ -62,3 +62,7 @@ _Nothing recorded yet._
 | G.SD-T39 | 2026-11-30 | feature | closed | As a player, I want each drop's time and per-phase breakdown in the log, so that I can see the saving | built: v20.0.0 on Thunderstore (88b55bb); docs/overview.md Features |
 | G.SD-T40 | 2026-11-30 | feature | closed | As a player, I want [0. Mod] Enabled to turn the mod off without uninstalling it | built: v20.0.0 on Thunderstore (88b55bb); docs/overview.md Features |
 | G.SD-T41 | 2026-11-30 | feature | closed | Built: GtfoSkipDrop on Thunderstore | built: https://thunderstore.io/c/gtfo/p/MindAttic/GtfoSkipDrop/ |
+| G.SD-T42 | 2026-11-30 | feature | closed | A developer builds the plugin and packages the Thunderstore zip with build.ps1 | built: f32290a (build.ps1) |
+| G.SD-T43 | 2026-12-03 | chore | open | Commit the regenerated docs/USER_STORIES.md before the workspace reset (MAT-T541) | — |
+| G.SD-T44 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
+| G.SD-T45 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
