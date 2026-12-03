@@ -63,6 +63,6 @@ _Nothing recorded yet._
 | G.SD-T40 | 2026-11-30 | feature | closed | As a player, I want [0. Mod] Enabled to turn the mod off without uninstalling it | built: v20.0.0 on Thunderstore (88b55bb); docs/overview.md Features |
 | G.SD-T41 | 2026-11-30 | feature | closed | Built: GtfoSkipDrop on Thunderstore | built: https://thunderstore.io/c/gtfo/p/MindAttic/GtfoSkipDrop/ |
 | G.SD-T42 | 2026-11-30 | feature | closed | A developer builds the plugin and packages the Thunderstore zip with build.ps1 | built: f32290a (build.ps1) |
-| G.SD-T43 | 2026-12-03 | chore | open | Commit the regenerated docs/USER_STORIES.md before the workspace reset (MAT-T541) | — |
+| G.SD-T43 | 2026-12-03 | chore | closed | Commit the regenerated docs/USER_STORIES.md before the workspace reset (MAT-T541) | b22f926 |
 | G.SD-T44 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
-| G.SD-T45 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
+| G.SD-T45 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
